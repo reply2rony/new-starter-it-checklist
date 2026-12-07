@@ -1,0 +1,23 @@
+task_id,phase,category,task,owner,status,due_date,completed_date,note
+NS-01,Before Day One,Account,Create user account,System Admin,Done,2026-12-05,2026-12-04,Sample: account created a day early.
+NS-02,Before Day One,Account,Set temporary password and ask for change at first login,System Admin,Done,2026-12-05,2026-12-04,"Sample: give the password in person, never in the checklist."
+NS-03,Before Day One,Account,Add account to the starter's team groups,System Admin,Done,2026-12-05,2026-12-05,Sample: check the role needs each group.
+NS-04,Before Day One,Device,Prepare laptop — check it powers on and updates are applied,Desktop Support,Done,2026-12-05,2026-12-05,Sample: a laptop handed over untested is a day-one ticket.
+NS-05,Before Day One,Device,Install standard applications on the laptop,Desktop Support,Done,2026-12-05,2026-12-05,"Sample: use the standard list, not a custom build."
+NS-06,Before Day One,Device,Remove previous user's data if the laptop is reused,Desktop Support,Done,2026-12-05,2026-12-05,Sample: wipe it fully — never hand on another user's files.
+NS-07,Before Day One,Email,Create mailbox and test send and receive,System Admin,Done,2026-12-06,2026-12-06,Sample: test the login yourself before the starter arrives.
+NS-08,Before Day One,Email,Add the starter to the team mailing lists,System Admin,Pending,2026-12-06,,Sample: wait for the manager to confirm which lists.
+NS-09,Before Day One,Applications,Request ERP access — needs manager approval,ERP Admin,Blocked,2026-12-05,,Sample: blocked — approval not yet received.
+NS-10,Before Day One,Applications,Check licences are available for the starter's apps,System Admin,Pending,2026-12-06,,Sample: one licence was short — check before day one.
+NS-11,Before Day One,Access & Security,Set up multi-factor authentication,System Admin,Pending,2026-12-07,,Sample: needs the starter's phone on day one.
+NS-12,Before Day One,Access & Security,"Arrange desk, phone, and network access",Desktop Support,Done,2026-12-06,2026-12-06,Sample: tell the starter where to sit and who to ask for.
+NS-13,Day One,Day One,Hand over the laptop and log in together,Desktop Support,Done,2026-12-07,2026-12-07,Sample: watch the starter log in with their own password.
+NS-14,Day One,Day One,Check email and main applications open,Desktop Support,Done,2026-12-07,2026-12-07,Sample: a quick check on day one saves a call on day two.
+NS-15,Day One,Day One,Show the starter where the helpdesk is and how to raise a ticket,Helpdesk,Done,2026-12-07,2026-12-07,Sample: a starter who cannot ask for help struggles quietly.
+NS-16,Day One,Day One,"Explain screen lock, lost device reporting, and account lock help",Helpdesk,Pending,2026-12-07,,Sample: give the basic rules on day one.
+NS-17,First Week,Applications,Confirm remaining applications are working,ERP Admin,Pending,2026-12-11,,Sample: the ones that needed approval or a licence.
+NS-18,First Week,Applications,"Check the starter can reach reports, shared folders, and printers",Desktop Support,Pending,2026-12-11,,Sample: check everything the role needs.
+NS-19,First Week,Access & Security,Confirm building access badge is working,System Admin,Pending,2026-12-09,,Sample: test the badge at the main door.
+NS-20,First Week,Day One,Ask the starter what is still missing,Helpdesk,Pending,2026-12-11,,Sample: they are the only one who knows what they cannot do.
+NS-21,First Month,Account,Review what was missed or late and update this checklist,,Pending,2027-01-07,,Sample: no owner yet — assign one at the month review.
+NS-22,First Month,Device,Retire checklist steps that no longer apply,,Pending,2027-01-07,,Sample: a replaced system means retired steps.
